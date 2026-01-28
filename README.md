@@ -51,5 +51,6 @@
 
 Проект завершён и зафиксирован как этап практики по HTML/CSS.
 
-
+Демо
+GitHub Pages: (https://yaramir777.github.io/product-page/)
 
