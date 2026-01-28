@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+
+
+  <header class="header">
+    <nav class="header__nav">
+      <ul class="header__list">
+        <li class="header__item"><a href="#" class="header__link">
+            <img src="https://img.icons8.com/?size=100&id=saSupsgVcmJe&format=png&color=000000" alt="логотип"></a></li>
+        <li class="header__item"><a href="#" class="header__link">Наушники</a></li>
+        <li class="header__item"><a href="#" class="header__link">категории</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main class="main">
+    <div class="layout">
+
+      <article class="product">
+
+        <header class="product__header">
+          <h1 class="product__name">
+            Беспроводные наушники AirPro 2 с шумоподавлением
+          </h1>
+          <p class="product__meta">
+            Артикул: 1554929949 · В наличии
+          </p>
+        </header>
+
+        <section class="gallery">
+          <h2 class="gallery__title">Галерея</h2>
+
+          <div class="gallery__grid">
+            <figure class="gallery__item">
+              <img src="./assets/наушники в кейсе.png" alt="Наушники AirPro 2 в зарядном кейсе">
+            </figure>
+
+            <figure class="gallery__item">
+              <img src="./assets/наушники без кейса.png" alt="Наушники AirPro 2 без кейса">
+            </figure>
+
+            <figure class="gallery__item">
+              <img src="./assets/один наушник.png" alt="Один наушник AirPro 2 крупным планом">
+            </figure>
+
+            <figure class="gallery__item">
+              <img src="./assets/комплект.png" alt="Комплект поставки AirPro 2">
+            </figure>
+          </div>
+        </section>
+
+        <section class="purchase">
+          <h2 class="purchase__title">Покупка</h2>
+
+          <p class="purchase__price">
+            <span class="purchase__value">2000</span>
+            <span class="purchase__currency">₽</span>
+          </p>
+
+          <form class="purchase__form" action="#" method="post">
+            <label>
+              Цвет
+              <select name="color">
+                <option value="white">Белый</option>
+                <option value="black">Чёрный</option>
+              </select>
+            </label>
+
+            <button type="submit" class="purchase__button">
+              Купить
+            </button>
+          </form>
+        </section>
+
+        <section class="description">
+          <h2 class="description__title">Описание</h2>
+
+          <p>
+            AirPro 2 — это беспроводные наушники с активным шумоподавлением,
+            предназначенные для повседневного использования и прослушивания музыки
+            в дороге.
+          </p>
+
+          <p>
+            Модель оснащена сенсорным управлением, поддерживает Bluetooth 5.0
+            и обеспечивает до 24 часов работы с учётом зарядного кейса.
+          </p>
+        </section>
+
+        <section class="specs">
+          <h2 class="specs__title">Характеристики</h2>
+
+          <dl class="specs__list">
+            <div class="specs__row">
+              <dt class="specs__term">Тип</dt>
+              <dd class="specs__desc">Беспроводные наушники</dd>
+            </div>
+
+            <div class="specs__row">
+              <dt class="specs__term">Конструкция</dt>
+              <dd class="specs__desc">Вкладыши</dd>
+            </div>
+
+            <div class="specs__row">
+              <dt class="specs__term">Шумоподавление</dt>
+              <dd class="specs__desc">Активное</dd>
+            </div>
+
+            <div class="specs__row">
+              <dt class="specs__term">Bluetooth</dt>
+              <dd class="specs__desc">5.0</dd>
+            </div>
+
+            <div class="specs__row">
+              <dt class="specs__term">Время работы</dt>
+              <dd class="specs__desc">До 24 часов с кейсом</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="reviews">
+          <h2 class="reviews__title">Отзывы</h2>
+
+          <article class="review">
+            <header class="review__header">
+              <span class="review__author">Александр</span>
+              <time class="review__date">28 сентября 2025</time>
+            </header>
+
+            <p class="review__text">
+              Звук отличный, шумодав работает, за свою цену — топ.
+            </p>
+          </article>
+        </section>
+
+      </article>
+
+      <aside class="sidebar">
+
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">Доставка и возврат</h2>
+          <p>Быстрая доставка, возврат в течение 14 дней.</p>
+        </section>
+
+        <section class="sidebar__section">
+          <h2 class="sidebar__title">Похожие товары</h2>
+          <ul class="sidebar__list">
+            <li class="sidebar__item"><a class="sidebar__link" href="#">AirPro 1</a></li>
+            <li class="sidebar__item"><a class="sidebar__link" href="#">SoundMax Pro</a></li>
+          </ul>
+        </section>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <h2 class="footer__title">Контакты</h2>
+    <p class="footer__text">Email / Telegram /</p>
+  </footer>
+
+</body>
+
+</html>
